@@ -1,0 +1,30 @@
+[
+  {
+    "area": "Agents",
+    "topic": "Tool Learning & Data Generation"
+  },
+  {
+    "area": "Agents",
+    "topic": "Agentic Usability"
+  },
+  {
+    "area": "Agents",
+    "topic": "World Modeling"
+  },
+  {
+    "area": "Agents",
+    "topic": "Agentic RL"
+  },
+  {
+    "area": "Reasoning",
+    "topic": "Test-Time Scaling"
+  },
+  {
+    "area": "Evaluation",
+    "topic": ""
+  },
+  {
+    "area": "Multimodalities",
+    "topic": "Speech Translation"
+  }
+]

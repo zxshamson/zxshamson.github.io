@@ -1,0 +1,109 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "vendor/breakpoint/breakpoint",
+
+    "themes",
+    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
+    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
+    "include/mixins",
+    "vendor/susy/susy",
+
+    "layout/reset",
+    "layout/base",
+
+    "include/utilities",
+    "layout/tables",
+    "layout/buttons",
+    "layout/notices",
+    "layout/masthead",
+    "layout/navigation",
+    "layout/footer",
+    "syntax",
+
+    "layout/forms",
+
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar"
+;
+/* Personal publication typography, using the theme's light/dark colors. */
+.publication { margin: 0 0 1.6em; }
+.publication h3 { margin: 0 0 .35em; font-size: 1em; line-height: 1.5; }
+.publication p { margin: .25em 0; font-size: .85em; }
+.publication .publication-venue { font-style: italic; }
+.publication .publication-award { color: var(--global-link-color); font-style: normal; }
+.publication-links a { text-decoration: underline; text-underline-offset: 3px; }
+.page__content { overflow-wrap: break-word; }
+.talk-slides-pending { opacity: .6; }
+.talk-slides-link { display: inline-block; padding: 3px 9px; border: 1px solid currentColor; border-radius: 3px; font-size: 11px; text-decoration: none; white-space: nowrap; }
+/* Academic service and talks: compact CV entries and slide previews. */
+.page__content .academic-service-list { list-style: none; margin: 0 0 2em; padding: 0; }
+.page__content .academic-service-list li { margin: 0 0 .65em; font-size: .97em; line-height: 1.8; }
+.academic-service-list strong { font-weight: 600; }
+.service-period { font-size: .9em; opacity: .7; }
+.invited-talk { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 25px; align-items: start; padding: 1.25em 0; }
+.invited-talk + .invited-talk { border-top: 1px solid var(--global-border-color); }
+.talk-cover-link { display: block; color: inherit; text-decoration: none !important; }
+.page__content .talk-cover-link img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--global-border-color); border-radius: 4px; box-shadow: 0 3px 12px rgba(0, 0, 0, .1); }
+.talk-cover-caption { display: flex; justify-content: space-between; align-items: center; padding-top: .55em; font-size: .68em; letter-spacing: .025em; opacity: .75; }
+.talk-cover-link:hover .talk-cover-caption { color: var(--global-link-color); opacity: 1; }
+.talk-cover-link:hover img { border-color: var(--global-link-color); }
+.invited-talk-details { min-width: 0; }
+.page__content .invited-talk-event { display: flex; flex-wrap: wrap; gap: .3em 1em; align-items: baseline; margin: 0 0 .55em; font-size: .82em; }
+.invited-talk-event a { color: inherit; font-weight: 600; text-decoration: none; }
+.invited-talk-event a:hover { text-decoration: underline; }
+.invited-talk-event time { opacity: .65; white-space: nowrap; }
+.page__content .invited-talk h3 { margin: 0 0 .55em; font-size: 1.08em; line-height: 1.55; }
+.page__content .invited-talk-context { margin: 0; font-size: .86em; line-height: 1.65; opacity: .7; }
+@media (max-width: 600px) {
+  .invited-talk { grid-template-columns: 1fr; gap: 16px; }
+  .talk-cover-link { width: min(260px, 100%); }
+}
+a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 4px; }
+
+/* Compact paper rows: venue badge and thumbnail beside the bibliography. */
+.publication--illustrated { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 24px; align-items: start; margin-bottom: 2em; }
+.page__content .publication-figure { display: block; margin: .15em 0 0; width: 148px; }
+.publication-badge { display: block; margin-bottom: 6px; padding: 4px 6px; border-radius: 5px; background: #476582; color: #fff; font-size: 13px; font-weight: 700; line-height: 1.4; text-align: center; box-shadow: 0 2px 7px rgba(0,0,0,.12); }
+.publication-badge[data-venue="acl"] { background: #3979b5; }
+.publication-badge[data-venue="emnlp"] { background: #268b91; }
+.publication-badge[data-venue="naacl"] { background: #438664; }
+.publication-badge[data-venue="iclr"] { background: #e6ba58; color: #49370f; }
+.publication-badge[data-venue="neurips"] { background: #dc914b; color: #49260e; }
+.publication-badge[data-venue="icml"] { background: #f0cf78; color: #493b16; }
+.publication-badge[data-venue="aaai"] { background: #8064a2; }
+.publication-badge[data-venue="preprint"] { background: #c8cdd3; color: #424951; }
+.publication-figure > a { display: block; padding: 2px; border-radius: 5px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.16); }
+.page__content .publication-figure img { display: block; width: 100%; height: auto; max-height: 60px; object-fit: contain; margin: 0; border-radius: 0; }
+.publication-details { min-width: 0; }
+.page__content .publication-author-note { font-size: .72em; color: #777; font-weight: 400; }
+html[data-theme="dark"] .page__content .publication-author-note { color: #aaa; }
+.page__content .publication h3 { margin: 0 0 .25em; font-size: 1em; line-height: 1.45; }
+.publication h3 a { color: inherit; text-decoration: none; }
+.publication h3 a:hover { text-decoration: underline; }
+.page__content .publication .publication-authors { font-size: .82em; line-height: 1.5; }
+.publication-authors strong { text-decoration: underline; text-underline-offset: 3px; }
+.page__content .publication .publication-venue { margin: .3em 0 .6em; font-size: .85em; }
+.page__content .publication .publication-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.publication-links a { display: inline-block; padding: 5px 12px; border: 1px solid currentColor; border-radius: 3px; color: inherit; font-size: 11px; line-height: 1.4; text-decoration: none; }
+.publication-links a:hover { color: var(--global-link-color); }
+@media (max-width: 600px) {
+  .publication--illustrated { grid-template-columns: 105px minmax(0, 1fr); gap: 14px; }
+  .page__content .publication-figure { width: 105px; }
+  .page__content .publication-figure img { max-height: 46px; }
+  .publication-badge { font-size: 11px; }
+}
+@media (max-width: 380px) {
+  .publication--illustrated { grid-template-columns: 1fr; gap: 12px; }
+  .page__content .publication-figure { width: 130px; }
+}

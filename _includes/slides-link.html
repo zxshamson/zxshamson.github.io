@@ -1,0 +1,13 @@
+{%- assign slides_file = site.static_files | where: 'path', include.path | first -%}
+{%- if slides_file or include.path contains '://' -%}
+{%- if include.cover -%}
+<a class="talk-cover-link" href="{{ include.path | relative_url | escape }}" target="_blank" rel="noopener" aria-label="Open {{ include.event | escape }} slides (PDF, new tab)">
+  <img src="{{ include.cover | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ include.event | escape }} presentation title slide" width="900" height="507" loading="lazy" decoding="async">
+  <span class="talk-cover-caption">View slides <span aria-hidden="true">↗</span></span>
+</a>
+{%- else -%}
+<a class="talk-slides-link" href="{{ include.path | relative_url | escape }}" target="_blank" rel="noopener">SLIDES</a>
+{%- endif -%}
+{%- else -%}
+<small class="talk-slides-pending">{{ include.pending }}</small>
+{%- endif -%}

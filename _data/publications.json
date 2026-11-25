@@ -1,0 +1,423 @@
+[
+  {
+    "id": "ace-lens",
+    "title": "What Makes Good Agentic Data? An ACE Lens on Data Generation for LLM Agents",
+    "authors": "Xingshan Zeng, Zishan Xu, Boju Zhang, Yuzhou Wu, Lingzhi Wang, Jianghao Lin, Liangyou Li, Yasheng Wang, Lifeng Shang, Xin Jiang, Weinan Zhang, Yong Yu, Qun Liu, Weiwen Liu",
+    "year": 2026,
+    "venue": "Preprint 2026 (A Survey for Agentic Data Generation)",
+    "url": "https://arxiv.org/abs/2608.27260",
+    "area": "Agents",
+    "topic": "Tool Learning & Data Generation",
+    "venue_label": "Preprint",
+    "figure": {
+      "image": "/images/publications/ace-lens.webp",
+      "thumbnail": "/images/publications/ace-lens-thumb.webp",
+      "number": 1,
+      "alt": "What Makes Good Agentic Data? An ACE Lens on Data Generation for LLM Agents — Figure 1",
+      "source": "https://arxiv.org/pdf/2608.27260",
+      "width": 600,
+      "height": 300
+    }
+  },
+  {
+    "id": "toolace-mt",
+    "title": "ToolACE-MT: Non-Autoregressive Generation for Agentic Multi-Turn Interaction",
+    "authors": "Xingshan Zeng, Weiwen Liu, Lingzhi Wang, Liangyou Li, Fei Mi, Yasheng Wang, Lifeng Shang, Xin Jiang, Qun Liu",
+    "year": 2026,
+    "venue": "In Proceedings of ICLR 2026",
+    "url": "https://arxiv.org/abs/2508.12685",
+    "area": "Agents",
+    "topic": "Tool Learning & Data Generation",
+    "figure": {
+      "image": "/images/publications/toolace-mt.webp",
+      "thumbnail": "/images/publications/toolace-mt-thumb.webp",
+      "number": 2,
+      "alt": "ToolACE-MT: Non-Autoregressive Generation for Agentic Multi-Turn Interaction — Figure 2",
+      "source": "https://arxiv.org/pdf/2508.12685",
+      "width": 600,
+      "height": 200
+    },
+    "venue_label": "ICLR"
+  },
+  {
+    "id": "toolace-r",
+    "title": "ToolACE-R: Model-aware Iterative Training and Adaptive Refinement for Tool Learning",
+    "authors": "Xingshan Zeng, Weiwen Liu, Xu Huang, Zezhong Wang, Lingzhi Wang, Liangyou Li, Yasheng Wang, Lifeng Shang, Xin Jiang, Ruiming Tang, Qun Liu",
+    "year": 2026,
+    "venue": "In Proceedings of AAAI 2026",
+    "url": "https://arxiv.org/abs/2504.01400",
+    "area": "Agents",
+    "topic": "Tool Learning & Data Generation",
+    "figure": {
+      "image": "/images/publications/toolace-r.webp",
+      "thumbnail": "/images/publications/toolace-r-thumb.webp",
+      "number": 1,
+      "alt": "ToolACE-R: Model-aware Iterative Training and Adaptive Refinement for Tool Learning — Figure 1",
+      "source": "https://arxiv.org/pdf/2504.01400",
+      "width": 600,
+      "height": 200
+    },
+    "venue_label": "AAAI"
+  },
+  {
+    "id": "toolace",
+    "title": "ToolACE: Winning the Points of LLM Function Calling",
+    "authors": "Weiwen Liu*, Xu Huang*, Xingshan Zeng*, Xinlong Hao, Shuai Yu, Dexun Li, Shuai Wang, Weinan Gan, Zhengying Liu, Yuanqing Yu, Zezhong Wang, et al.",
+    "year": 2025,
+    "venue": "In Proceedings of ICLR 2025",
+    "url": "https://arxiv.org/abs/2409.00920",
+    "area": "Agents",
+    "topic": "Tool Learning & Data Generation",
+    "figure": {
+      "image": "/images/publications/toolace.webp",
+      "thumbnail": "/images/publications/toolace-thumb.webp",
+      "number": 1,
+      "alt": "ToolACE: Winning the Points of LLM Function Calling — Figure 1",
+      "source": "https://arxiv.org/pdf/2409.00920",
+      "width": 600,
+      "height": 200
+    },
+    "venue_label": "ICLR",
+    "open_resources": [
+      {
+        "label": "MODELS",
+        "url": "https://huggingface.co/Team-ACE/ToolACE-8B"
+      },
+      {
+        "label": "DATA",
+        "url": "https://huggingface.co/datasets/Team-ACE/ToolACE"
+      }
+    ]
+  },
+  {
+    "id": "toolflow",
+    "title": "ToolFlow: Boosting LLM Tool-Calling Through Natural and Coherent Dialogue Synthesis",
+    "authors": "Zezhong Wang, Xingshan Zeng#, Weiwen Liu, Liangyou Li, Yasheng Wang, Lifeng Shang, Xin Jiang, Qun Liu, Kam-Fai Wong",
+    "year": 2025,
+    "venue": "In Proceedings of NAACL 2025",
+    "url": "https://arxiv.org/abs/2410.18447",
+    "area": "Agents",
+    "topic": "Tool Learning & Data Generation",
+    "figure": {
+      "image": "/images/publications/toolflow.webp",
+      "thumbnail": "/images/publications/toolflow-thumb.webp",
+      "number": 1,
+      "alt": "ToolFlow: Boosting LLM Tool-Calling Through Natural and Coherent Dialogue Synthesis — Figure 1",
+      "source": "https://arxiv.org/pdf/2410.18447",
+      "width": 600,
+      "height": 200
+    },
+    "venue_label": "NAACL"
+  },
+  {
+    "id": "ace-router",
+    "title": "ACE-Router: Generalizing History-Aware Routing from MCP Tools to the Agent Web",
+    "authors": "Zhiyuan Yao, Zishan Xu, Yifu Guo, Zhiguang Han, Cheng Yang, Shuo Zhang, Weinan Zhang, Xingshan Zeng#, Weiwen Liu#",
+    "year": 2026,
+    "venue": "In Proceedings of ACL 2026",
+    "url": "https://arxiv.org/abs/2601.08276",
+    "area": "Agents",
+    "topic": "Agentic Usability",
+    "figure": {
+      "image": "/images/publications/ace-router.webp",
+      "thumbnail": "/images/publications/ace-router-thumb.webp",
+      "number": 2,
+      "alt": "ACE-Router: Generalizing History-Aware Routing from MCP Tools to the Agent Web — Figure 2",
+      "source": "https://arxiv.org/pdf/2601.08276",
+      "width": 600,
+      "height": 300
+    },
+    "venue_label": "ACL",
+    "open_resources": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/euyis1019/ACE-Router"
+      }
+    ]
+  },
+  {
+    "id": "srca",
+    "title": "Stepwise Reasoning Checkpoint Analysis: A Test Time Scaling Method to Enhance LLMs’ Reasoning",
+    "authors": "Zezhong Wang, Xingshan Zeng#, Weiwen Liu, Yufei Wang, Liangyou Li, Yasheng Wang, Lifeng Shang, Xin Jiang, Qun Liu, Kam-Fai Wong",
+    "year": 2025,
+    "venue": "In Proceedings of EMNLP 2025",
+    "url": "https://arxiv.org/abs/2505.17829",
+    "area": "Reasoning",
+    "topic": "Test-Time Scaling",
+    "figure": {
+      "image": "/images/publications/srca.webp",
+      "thumbnail": "/images/publications/srca-thumb.webp",
+      "number": 1,
+      "alt": "Stepwise Reasoning Checkpoint Analysis: A Test Time Scaling Method to Enhance LLMs’ Reasoning — Figure 1",
+      "source": "https://arxiv.org/pdf/2505.17829",
+      "width": 600,
+      "height": 300
+    },
+    "venue_label": "EMNLP"
+  },
+  {
+    "id": "cop",
+    "title": "Chain-of-Probe: Examining the Necessity and Accuracy of CoT Step-by-Step",
+    "authors": "Zezhong Wang, Xingshan Zeng#, Weiwen Liu, Yufei Wang, Liangyou Li, Yasheng Wang, Lifeng Shang, Xin Jiang, Qun Liu, Kam-Fai Wong",
+    "year": 2025,
+    "venue": "In Findings of NAACL 2025",
+    "url": "https://arxiv.org/abs/2406.16144",
+    "area": "Reasoning",
+    "topic": "Test-Time Scaling",
+    "figure": {
+      "image": "/images/publications/cop.webp",
+      "thumbnail": "/images/publications/cop-thumb.webp",
+      "number": 2,
+      "alt": "Chain-of-Probe: Examining the Necessity and Accuracy of CoT Step-by-Step — Figure 2",
+      "source": "https://arxiv.org/pdf/2406.16144",
+      "width": 600,
+      "height": 200
+    },
+    "venue_label": "NAACL"
+  },
+  {
+    "id": "envace",
+    "title": "EnvACE: Internalizing Environment Dynamics via World Rehearsal for Agentic Reinforcement Learning",
+    "authors": "Zishan Xu*, Zhiyuan Yao*, Yuxin Chen, Yifu Guo, Zhengxi Lu, Yuquan Lu, Jinyang Huang, Yan Xu, Yasheng Wang#, Weinan Zhang, Xingshan Zeng#, Weiwen Liu#",
+    "year": 2026,
+    "venue": "Preprint 2026",
+    "url": "https://arxiv.org/abs/2608.06197",
+    "area": "Agents",
+    "topic": "World Modeling",
+    "venue_label": "Preprint",
+    "open_resources": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/Within-yao/EnvACE"
+      },
+      {
+        "label": "MODELS",
+        "url": "https://github.com/Within-yao/EnvACE#model-weights"
+      }
+    ],
+    "figure": {
+      "image": "/images/publications/envace.webp",
+      "thumbnail": "/images/publications/envace-thumb.webp",
+      "number": 2,
+      "alt": "EnvACE: Internalizing Environment Dynamics via World Rehearsal for Agentic Reinforcement Learning — Figure 2",
+      "source": "https://arxiv.org/pdf/2608.06197",
+      "width": 600,
+      "height": 300
+    }
+  },
+  {
+    "id": "artis",
+    "title": "ARTIS: Agentic Risk-Aware Test-Time Scaling via Iterative Simulation",
+    "authors": "Xingshan Zeng, Lingzhi Wang, Weiwen Liu, Liangyou Li, Yasheng Wang, Lifeng Shang, Xin Jiang, Qun Liu",
+    "year": 2026,
+    "venue": "In Proceedings of NeurIPS 2026",
+    "url": "https://arxiv.org/abs/2602.01709",
+    "area": "Agents",
+    "topic": "World Modeling",
+    "figure": {
+      "image": "/images/publications/artis.webp",
+      "thumbnail": "/images/publications/artis-thumb.webp",
+      "number": 2,
+      "alt": "ARTIS: Agentic Risk-Aware Test-Time Scaling via Iterative Simulation — Figure 2",
+      "source": "https://arxiv.org/pdf/2602.01709",
+      "width": 600,
+      "height": 250
+    },
+    "venue_label": "NeurIPS"
+  },
+  {
+    "id": "envfactory",
+    "title": "EnvFactory: Scaling Tool-Use Agents via Executable Environments Synthesis and Robust RL",
+    "authors": "Minrui Xu*, Zilin Wang*, Mengyi Deng, Zhiwei Li, Zhicheng Yang, Xiao Zhu, Yinhong Liu, Boyu Zhu, Baiyu Huang, Chao Chen, Heyuan Deng, Fei Mi, Lifeng Shang, Xingshan Zeng#, Zhijiang Guo#",
+    "year": 2026,
+    "venue": "Preprint 2026",
+    "url": "https://arxiv.org/abs/2605.18703",
+    "area": "Agents",
+    "topic": "Agentic RL",
+    "venue_label": "Preprint",
+    "figure": {
+      "image": "/images/publications/envfactory.webp",
+      "thumbnail": "/images/publications/envfactory-thumb.webp",
+      "number": 1,
+      "alt": "EnvFactory: Scaling Tool-Use Agents via Executable Environments Synthesis and Robust RL — Figure 1",
+      "source": "https://arxiv.org/pdf/2605.18703",
+      "width": 600,
+      "height": 300
+    },
+    "open_resources": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/LARK-AI-Lab/EnvFactory"
+      },
+      {
+        "label": "MODELS",
+        "url": "https://huggingface.co/LARK-Lab/EnvFactory-8B"
+      },
+      {
+        "label": "DATA",
+        "url": "https://huggingface.co/datasets/LARK-Lab/EnvFactory-RL"
+      }
+    ]
+  },
+  {
+    "id": "m4le",
+    "title": "M4LE: A Multi-Ability Multi-Range Multi-Task Multi-Domain Long-Context Evaluation Benchmark for Large Language Models",
+    "authors": "Wai-Chung Kwan, Xingshan Zeng, Yufei Wang, Yusen Sun, Yuxin Jiang, Liangyou Li, Lifeng Shang, Qun Liu, Kam-Fai Wong",
+    "year": 2024,
+    "venue": "In Proceedings of ACL 2024",
+    "url": "https://arxiv.org/abs/2310.19240",
+    "award": "Outstanding Paper Award",
+    "area": "Evaluation",
+    "topic": "",
+    "figure": {
+      "image": "/images/publications/m4le.webp",
+      "thumbnail": "/images/publications/m4le-thumb.webp",
+      "number": 1,
+      "alt": "M4LE: A Multi-Ability Multi-Range Multi-Task Multi-Domain Long-Context Evaluation Benchmark for Large Language Models — Figure 1",
+      "source": "https://arxiv.org/pdf/2310.19240",
+      "width": 600,
+      "height": 250
+    },
+    "venue_label": "ACL",
+    "open_resources": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/KwanWaiChung/M4LE"
+      },
+      {
+        "label": "DATA",
+        "url": "https://huggingface.co/datasets/wckwan/M4LE"
+      }
+    ]
+  },
+  {
+    "id": "mt-eval",
+    "title": "MT-Eval: A Multi-Turn Capabilities Evaluation Benchmark for Large Language Models",
+    "authors": "Wai-Chung Kwan, Xingshan Zeng, Yuxin Jiang, Yufei Wang, Liangyou Li, Lifeng Shang, Xin Jiang, Qun Liu, Kam-Fai Wong",
+    "year": 2024,
+    "venue": "In Proceedings of EMNLP 2024",
+    "url": "https://arxiv.org/abs/2401.16745",
+    "area": "Evaluation",
+    "topic": "",
+    "figure": {
+      "image": "/images/publications/mt-eval.webp",
+      "thumbnail": "/images/publications/mt-eval-thumb.webp",
+      "number": 1,
+      "alt": "MT-Eval: A Multi-Turn Capabilities Evaluation Benchmark for Large Language Models — Figure 1",
+      "source": "https://arxiv.org/pdf/2401.16745",
+      "width": 600,
+      "height": 250
+    },
+    "venue_label": "EMNLP",
+    "open_resources": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/KwanWaiChung/MT-Eval"
+      },
+      {
+        "label": "DATA",
+        "url": "https://huggingface.co/datasets/wckwan/MT-Eval"
+      }
+    ]
+  },
+  {
+    "id": "acebench",
+    "title": "ACEBench: A Comprehensive Evaluation of LLM Tool Usage",
+    "authors": "Chen Chen, Xinlong Hao, Weiwen Liu, Xu Huang, Xingshan Zeng, Shuai Yu, Dexun Li, Yuefeng Huang, Xiangcheng Liu, Wang Xinzhi, Wu Liu",
+    "year": 2025,
+    "venue": "In Findings of EMNLP 2025",
+    "url": "https://aclanthology.org/2025.findings-emnlp.697/",
+    "area": "Evaluation",
+    "topic": "",
+    "figure": {
+      "image": "/images/publications/acebench.webp",
+      "thumbnail": "/images/publications/acebench-thumb.webp",
+      "number": 1,
+      "alt": "ACEBench: A Comprehensive Evaluation of LLM Tool Usage — Figure 1",
+      "source": "https://aclanthology.org/2025.findings-emnlp.697.pdf",
+      "width": 600,
+      "height": 300
+    },
+    "venue_label": "EMNLP",
+    "open_resources": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/chenchen0103/ACEBench"
+      },
+      {
+        "label": "DATA",
+        "url": "https://github.com/chenchen0103/ACEBench/tree/main/data_all"
+      }
+    ]
+  },
+  {
+    "id": "followbench",
+    "title": "FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models",
+    "authors": "Yuxin Jiang, Yufei Wang, Xingshan Zeng, Wanjun Zhong, Liangyou Li, Fei Mi, Lifeng Shang, Xin Jiang, Qun Liu, Wei Wang",
+    "year": 2024,
+    "venue": "In Proceedings of ACL 2024",
+    "url": "https://arxiv.org/abs/2310.20410",
+    "area": "Evaluation",
+    "topic": "",
+    "figure": {
+      "image": "/images/publications/followbench.webp",
+      "thumbnail": "/images/publications/followbench-thumb.webp",
+      "number": 1,
+      "alt": "FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models — Figure 1",
+      "source": "https://arxiv.org/pdf/2310.20410",
+      "width": 600,
+      "height": 300
+    },
+    "venue_label": "ACL",
+    "open_resources": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/YJiangcm/FollowBench"
+      },
+      {
+        "label": "DATA",
+        "url": "https://huggingface.co/datasets/YuxinJiang/FollowBench"
+      }
+    ]
+  },
+  {
+    "id": "adatrans",
+    "title": "AdaTranS: Adapting with Boundary-based Shrinking for End-to-End Speech Translation",
+    "authors": "Xingshan Zeng, Liangyou Li, Qun Liu",
+    "year": 2023,
+    "venue": "In Findings of EMNLP 2023",
+    "url": "https://arxiv.org/abs/2212.08911",
+    "area": "Multimodalities",
+    "topic": "Speech Translation",
+    "figure": {
+      "image": "/images/publications/adatrans.webp",
+      "thumbnail": "/images/publications/adatrans-thumb.webp",
+      "number": 1,
+      "alt": "AdaTranS: Adapting with Boundary-based Shrinking for End-to-End Speech Translation — Figure 1",
+      "source": "https://arxiv.org/pdf/2212.08911",
+      "width": 600,
+      "height": 250
+    },
+    "venue_label": "EMNLP"
+  },
+  {
+    "id": "realtrans",
+    "title": "RealTranS: End-to-End Simultaneous Speech Translation with Convolutional Weighted-Shrinking Transformer",
+    "authors": "Xingshan Zeng, Liangyou Li, Qun Liu",
+    "year": 2021,
+    "venue": "In Findings of ACL 2021",
+    "url": "https://aclanthology.org/2021.findings-acl.218/",
+    "area": "Multimodalities",
+    "topic": "Speech Translation",
+    "figure": {
+      "image": "/images/publications/realtrans.webp",
+      "thumbnail": "/images/publications/realtrans-thumb.webp",
+      "number": 2,
+      "alt": "RealTranS: End-to-End Simultaneous Speech Translation with Convolutional Weighted-Shrinking Transformer — Figure 2",
+      "source": "https://arxiv.org/pdf/2106.04833",
+      "width": 600,
+      "height": 250
+    },
+    "venue_label": "ACL"
+  }
+]

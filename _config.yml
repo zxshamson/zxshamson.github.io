@@ -1,19 +1,166 @@
-# Site settings
-title: Yihui He blog
-email: yihuihe@foxmail.com
-description: "Musings of a Computer Scientist."
-baseurl: ""
-url: "http://yihui-he.github.io"
-blogurl: "http://yihui-he.github.io/blog"
-#twitter_username: karpathy
-github_username:  yihui-he
+# Welcome to Jekyll!
+#
+# This config file is meant for settings that affect your entire site, values
+# which you are expected to set up once and rarely need to edit after that.
+# For technical reasons, this file is *NOT* reloaded automatically when you use
+# `jekyll serve -l -H localhost`. If you change this file, please restart the
+# server process.
 
-# Build settings
+# Basic Site Settings
+locale                   : "en-US"
+site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+title                    : "Xingshan Zeng"
+title_separator          : "-"
+name                     : &name "Xingshan Zeng"
+description              : &description "Xingshan Zeng — NLP, LLM Agents, Reasoning, Evaluation and Multimodality"   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://zxshamson.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
+repository               : "zxshamson/zxshamson.github.io"
+
+author:
+  avatar: "profile.jpeg"
+  name: "Xingshan Zeng"
+  bio: "Researcher · LLM Agents"
+  location: "Hong Kong, China"
+  employer: "Huawei HKRC"
+  email: "zxshamson@gmail.com"
+  googlescholar: "https://scholar.google.com/citations?user=Ca08I6AAAAAJ&hl=en"
+  
+# SEO Related
+google_site_verification :
+bing_site_verification   :
+alexa_site_verification  :
+yandex_site_verification :
+
+
+# Social Sharing
+twitter:
+  username               : &twitter
+facebook:
+  username               :
+  app_id                 :
+  publisher              :
+og_image                 : profile.jpeg   # Social media default site image (lives in /images/)
+og_description           :  # Social media default site image description
+# For specifying social profiles
+# - https://developers.google.com/structured-data/customize/social-profiles
+social:
+  type                   : # Person or Organization (defaults to Person)
+  name                   : # If the user or organization name differs from the site's name
+  links: # An array of links to social media profiles
+
+
+# Analytics
+analytics:
+  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  google:
+    tracking_id          :
+
+
+# Reading Files
+include:
+  - _pages
+exclude:
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - assets/js/vendor
+  - CHANGELOG
+  - Capfile
+  - config
+  - Dockerfile
+  - Gemfile
+  - Gemfile.lock
+  - .local
+  - .jekyll-cache
+  - .jekyll-metadata
+  - preview*.log
+  - preview*.pid
+  - Gruntfile.js
+  - gulpfile.js
+  - LICENSE
+  - local
+  - log
+  - node_modules
+  - package.json*
+  - Rakefile
+  - README
+  - README.md
+  - preview.sh
+  - AGENTS.md
+  - tmp
+  - vendor
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+
+# Conversion
 markdown: kramdown
-permalink: pretty
-
 highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+
+# Markdown Processing
 kramdown:
   input: GFM
+  hard_wrap: false
   auto_ids: true
-  syntax_highlighter: rouge
+  header_links: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+
+# Default layout for the site's static pages.
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+
+
+# Outputting
+permalink: /:categories/:title/
+# paginate: 5 # amount of posts to show
+# paginate_path: /page:num/
+timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+
+
+# Plugins
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Mimic GitHub Pages with --safe
+whitelist:
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+
+# HTML Compression
+# - https://jch.penibelst.de/
+compress_html:
+  clippings: all
+  comments: ["<!-- ", " -->"]
+  ignore:
+    envs: development

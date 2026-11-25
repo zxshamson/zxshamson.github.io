@@ -1,0 +1,18 @@
+<article class="publication{% if paper.figure %} publication--illustrated{% endif %}" id="{{ paper.id }}">
+  {% if paper.figure %}
+  <figure class="publication-figure">
+    <span class="publication-badge" data-venue="{{ paper.venue_label | downcase | escape }}">{{ paper.venue_label | escape }} {{ paper.year }}</span>
+    <a href="{{ paper.figure.image | relative_url }}" target="_blank" rel="noopener" aria-label="View Figure {{ paper.figure.number }} for {{ paper.title | escape }} at full size">
+      <img src="{{ paper.figure.thumbnail | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ paper.figure.alt | escape }}" width="{{ paper.figure.width }}" height="{{ paper.figure.height }}" loading="lazy" decoding="async">
+    </a>
+  </figure>
+  {% endif %}
+  <div class="publication-details">
+  <h3><a href="{{ paper.url }}">{{ paper.title | escape }}</a></h3>
+  <p class="publication-authors">{{ paper.authors | escape | replace: 'Xingshan Zeng', '<strong>Xingshan Zeng</strong>' | replace: '#', '<sup>#</sup>' | replace: '*', '<sup>*</sup>' }}</p>
+  <p class="publication-venue">{{ paper.venue | escape }}{% if paper.award %} <strong class="publication-award">({{ paper.award | escape }})</strong>{% endif %}</p>
+  {% assign poster_path = '/files/posters/' | append: paper.id | append: '-poster.pdf' %}
+  {% assign poster_file = site.static_files | where: 'path', poster_path | first %}
+  <p class="publication-links">{% if paper.figure.source %}<a href="{{ paper.figure.source }}">PDF</a>{% endif %}{% for resource in paper.open_resources %}<a href="{{ resource.url | escape }}"{% if resource.description %} title="{{ resource.description | escape }}"{% endif %}>{{ resource.label }}</a>{% endfor %}{% if poster_file %}<a href="{{ poster_path | relative_url }}" target="_blank" rel="noopener">POSTER</a>{% endif %}</p>
+  </div>
+</article>

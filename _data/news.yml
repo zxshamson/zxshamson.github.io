@@ -1,0 +1,7 @@
+# Use Markdown links in text: [display text](https://example.com).
+- date: "2026.09"
+  text: "Two papers have been accepted to NeurIPS 2026, including [ARTIS](https://arxiv.org/abs/2602.01709)."
+- date: "2026.09"
+  text: "We have finished a survey for agentic data generation: [What Makes Good Agentic Data? An ACE Lens on Data Generation for LLM Agents](https://arxiv.org/abs/2608.27260)."
+- date: "2026.08"
+  text: "Our [ToolACE](https://huggingface.co/Team-ACE/ToolACE-8B) model has reached a total of 900k downloads."
